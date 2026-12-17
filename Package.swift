@@ -4,8 +4,8 @@ import PackageDescription
 #if canImport(Darwin)
 let radare2Target: Target = .binaryTarget(
     name: "Radare2",
-    url: "https://github.com/radareorg/SwiftyR2/releases/download/20261007-0b48eab/Radare2-20261007-0b48eab.xcframework.zip",
-    checksum: "6cb08a3a6e007ce6ca7197e116bd9752da361be59b1b70d5b6e569cc3ab4bd08"
+    url: "https://github.com/radareorg/SwiftyR2/releases/download/20261217-0a26ebb/Radare2-20261217-0a26ebb.xcframework.zip",
+    checksum: "aa6dcb28ddcad7681a671d0f12b6a3a9798a905fd4ef5eec5c85cb932715ca8d"
 )
 #else
 let radare2Target: Target = .systemLibrary(
